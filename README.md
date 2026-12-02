@@ -1,0 +1,69 @@
+# corso-notebooklm
+
+Skill per Claude Code che porta un corso universitario su NotebookLM. Parte dalla pagina del corso su Virtuale (Moodle UniBo) e dalle registrazioni video delle lezioni e arriva a un notebook con:
+- il materiale ufficiale dell'edizione su cui si sostiene l'esame;
+- una fonte per ogni lezione, con la trascrizione già corretta e un'intestazione che indica docente, argomento, slide di riferimento e chi è chi.
+
+## Cosa fa
+
+1. **Materiale.** Scarica il materiale da Virtuale con il cookie `MoodleSession` dell'utente. Quando esistono, preferisce i sorgenti ai PDF: slide Hugo e pagine wiki convertite in Markdown.
+2. **Audio.** Estrae l'audio dai video senza ricodificarlo e alza il volume delle registrazioni troppo basse.
+3. **Trascrizione.** Trascrive con Whisper large-v3 in modalità batched, sulla GPU del PC o su Colab.
+4. **Controllo.** Verifica che le trascrizioni siano complete: nessun file mancante, nessun buco, nessuna frase ripetuta in loop.
+5. **Correzioni.** Corregge solo i nomi e i termini trascritti male di cui è sicura e aggiunge le intestazioni.
+6. **Caricamento.** Carica tutto nel notebook e lo verifica con una domanda di prova.
+
+## Cosa serve passare
+
+- Il link del corso su Virtuale (`https://virtuale.unibo.it/course/view.php?id=…`).
+- Il cookie `MoodleSession`: lo trovi dopo il login su Virtuale, in F12 → Applicazione/Archiviazione → Cookie → `virtuale.unibo.it`. Dà accesso a Virtuale con il tuo account, quindi trattalo come una password. Scade quando chiudi la sessione.
+- L'anno accademico con cui sostieni l'esame.
+- Il notebook NotebookLM, esistente o da creare.
+- La cartella con i video delle lezioni e, se c'è, il loro elenco.
+- Se trascrivere sulla GPU del PC o su Colab. Per Colab devi collegare tu una GPU dal notebook: Runtime → Cambia tipo di runtime.
+
+Prompt di esempio:
+
+> Crea un notebook NotebookLM per il corso https://virtuale.unibo.it/course/view.php?id=XXXXX. Il cookie MoodleSession è `…`. Devo sostenere l'esame con le modalità dell'A.A. 2024/2025: usa solo il materiale di quell'anno. I video delle lezioni sono in `recordings_video/` e l'elenco è in `recordings_list.txt`.
+
+## Requisiti
+
+- ffmpeg, `html2text`, `pdftotext` (poppler).
+- Whisper large-v3 con faster-whisper nel venv `~/.local/share/whisper-venv` (skill trascrivi-audio) e una GPU NVIDIA. In alternativa il server MCP di Colab.
+- Il server MCP di NotebookLM (`notebooklm-mcp-cli`) con login fatto (`nlm login`).
+
+## Installazione
+
+Come skill personale:
+
+```bash
+ln -s ~/corso-notebooklm-skill/skills/corso-notebooklm ~/.agents/skills/corso-notebooklm
+ln -s ../../.agents/skills/corso-notebooklm ~/.claude/skills/corso-notebooklm
+```
+
+Oppure come plugin: `/plugin marketplace add ~/corso-notebooklm-skill`, poi `/plugin install corso-notebooklm@corso-notebooklm`.
+
+## Struttura
+
+```
+skills/corso-notebooklm/
+├── SKILL.md                      # il procedimento passo per passo
+├── references/
+│   ├── colab.md                  # trascrivere su Colab e problemi già incontrati
+│   └── corso-esempio.json        # configurazione reale (Distributed Systems 2024/25)
+└── scripts/
+    ├── virtuale.py               # elenca e scarica il materiale del corso
+    ├── hugo2md.py                # slide Hugo/reveal.js -> Markdown
+    ├── contenuto_pagina.py       # corpo di una pagina web/XWiki, da passare a html2text
+    ├── estrai_audio.sh           # video -> .m4a (copia o normalizza)
+    ├── trascrivi.sh              # trascrizione sulla GPU del PC
+    ├── trascrivi_batch.py        # faster-whisper batched, riprende da dove si era fermato
+    ├── colab_upload.py           # upload sul runtime Colab
+    ├── colab_avvia.py            # gira su Colab: installa e avvia i processi
+    ├── colab_pull.sh             # segue i processi e scarica le trascrizioni
+    ├── controlla.py              # completezza delle trascrizioni
+    ├── parole_sospette.py        # parole fuori dizionario, candidate alla correzione
+    └── prepara_notebooklm.py     # correzioni + intestazioni dai dati di corso.json
+```
+
+Gli script Python con logica propria contengono un controllo `demo()` che parte a ogni esecuzione.

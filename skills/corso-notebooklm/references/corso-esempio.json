@@ -1,0 +1,429 @@
+{
+  "corso": "Distributed Systems, A.A. 2024/2025 - Università di Bologna, Campus di Cesena",
+  "chi_e_chi": "Andrea Omicini insegna il Module 1 (teoria); Giovanni Ciatto insegna il Module 2 (laboratorio in Python); Matteo Magnini è il tutor del corso e ha registrato i video \"Python Programming 101\".",
+  "docenti": {
+    "O": "Andrea Omicini, docente del Module 1 (teoria)",
+    "C": "Giovanni Ciatto, docente del Module 2 (laboratorio)",
+    "M": "Matteo Magnini, tutor del corso (video preregistrato della serie Python Programming 101)"
+  },
+  "correzioni": [
+    [
+      "\\bReo Micini\\b",
+      "Andrea Omicini"
+    ],
+    [
+      "\\b(?:[RL]omi|Mi)(?:c|ch)ini\\b|\\bOmichini\\b",
+      "Omicini"
+    ],
+    [
+      "(?i)\\bgiovanni chatto\\b",
+      "Giovanni Ciatto"
+    ],
+    [
+      "\\b(?:Ciotto|Czapto)\\b",
+      "Ciatto"
+    ],
+    [
+      "\\b(?:[Gg]i?chatto|geciato|g chatto)\\b",
+      "gciatto"
+    ],
+    [
+      "(?i)\\bmatteo mangini\\b",
+      "Matteo Magnini"
+    ],
+    [
+      "\\bMatteo Magni\\b",
+      "Matteo Magnini"
+    ],
+    [
+      "\\bMattomagnini\\b",
+      "matteomagnini"
+    ],
+    [
+      "\\bModel ([12])\\b",
+      "Module \\1"
+    ],
+    [
+      "\\b(?:Establishment of the System|Debuta Systems)\\b",
+      "Distributed Systems"
+    ],
+    [
+      "(?i)\\b(?:disability|stability|distributive|distributer|sibuta|teputa|buddha) system",
+      "distributed system"
+    ],
+    [
+      "\\bdistributist\\b",
+      "distributed"
+    ],
+    [
+      "\\bBaxos\\b",
+      "Paxos"
+    ],
+    [
+      "\\bmultipaxels\\b",
+      "Multi-Paxos"
+    ],
+    [
+      "\\b(?:Corva|CORVA)\\b",
+      "CORBA"
+    ],
+    [
+      "\\bTelecomitania modems and rotors\\b",
+      "Telecom Italia modems and routers"
+    ],
+    [
+      "\\bTelecomitania\\b",
+      "Telecom Italia"
+    ],
+    [
+      "\\b(?:AJAID|JAID)\\b",
+      "JADE"
+    ],
+    [
+      "\\bBaffanio Vellifemine\\b",
+      "Fabio Bellifemine"
+    ],
+    [
+      "\\bTucson\\b",
+      "TuCSoN"
+    ],
+    [
+      "\\bCartago\\b",
+      "CArtAgO"
+    ],
+    [
+      "\\bSordari Carrera\\b",
+      "Nicholas Carriero"
+    ],
+    [
+      "\\bGala?n?ter\\b",
+      "Gelernter"
+    ],
+    [
+      "\\bCarr(?:era|ero)\\b",
+      "Carriero"
+    ],
+    [
+      "\\bYula Bomber\\b",
+      "Unabomber"
+    ],
+    [
+      "\\bPuget, Tapico\\b",
+      "Fuggetta, Picco"
+    ],
+    [
+      "\\bPeter Wegener and Dina Golding\\b",
+      "Peter Wegner and Dina Goldin"
+    ],
+    [
+      "\\bDanilo Canini\\b",
+      "Danilo Pianini"
+    ],
+    [
+      "\\bMario Brometti\\b",
+      "Mario Bravetti"
+    ],
+    [
+      "\\bManco Brandini\\b",
+      "Marco Prandini"
+    ],
+    [
+      "\\bCalegatti\\b",
+      "Callegati"
+    ],
+    [
+      "\\bMarco Ramelli\\b",
+      "Marco Ramilli"
+    ],
+    [
+      "\\bTannenbaum\\b",
+      "Tanenbaum"
+    ],
+    [
+      "\\bBorbaki\\b",
+      "Bourbaki"
+    ],
+    [
+      "\\baffiliated to Carter\\b",
+      "affiliated to Gartner"
+    ],
+    [
+      "\\bImagine Technologies\\b",
+      "Emerging Technologies"
+    ],
+    [
+      "\\bSEPI\\b",
+      "SETI"
+    ],
+    [
+      "\\bMarconter are\\b",
+      "Smart contracts are"
+    ],
+    [
+      "\\bpresentation machinings\\b",
+      "presentation mechanisms"
+    ],
+    [
+      "\\b(?:AFINET|IFINET)\\b",
+      "AF_INET"
+    ],
+    [
+      "\\bSockDigram\\b",
+      "SOCK_DGRAM"
+    ],
+    [
+      "\\bSOCKSTREAM\\b",
+      "SOCK_STREAM"
+    ],
+    [
+      "\\bDETTI variable\\b",
+      "dt variable"
+    ],
+    [
+      "\\b(?:dponpy|deepong pi)\\b",
+      "dpongpy"
+    ],
+    [
+      "\\bon PyPy\\b",
+      "on PyPI"
+    ],
+    [
+      "\\bPyPi\\b",
+      "PyPI"
+    ],
+    [
+      "\\b(?:Poitr|Poetria|Apoetry)\\b",
+      "Poetry"
+    ],
+    [
+      "\\bpoetry\\.tomla\\b",
+      "poetry.toml"
+    ],
+    [
+      "\\bPyProjectOML\\b",
+      "pyproject.toml"
+    ],
+    [
+      "\\bpysharm\\b",
+      "PyCharm"
+    ],
+    [
+      "\\bcodecob\\.io\\b",
+      "codecov.io"
+    ],
+    [
+      "\\bMutuale\\b",
+      "Virtuale"
+    ],
+    [
+      "\\bUniboc\\b",
+      "Unibo"
+    ]
+  ],
+  "lezioni": {
+    "DS 2024_2025 2024-09-13 (I)": {
+      "nome": "DS Lezione 2024-09-13 (I) - Magnini - Python 101 - Introduzione",
+      "docente": "M",
+      "argomento": "presentazione del corso e dei materiali su Python",
+      "slide": "DS Python Crash Course - 00 Index"
+    },
+    "DS 2024_2025 2024-09-13 (II)": {
+      "nome": "DS Lezione 2024-09-13 (II) - Magnini - Python 101 - Preliminari",
+      "docente": "M",
+      "argomento": "nozioni preliminari: riga di comando, processi, editor",
+      "slide": "DS Python Crash Course - 01 intro"
+    },
+    "DS 2024_2025 2024-09-13 (III)": {
+      "nome": "DS Lezione 2024-09-13 (III) - Magnini - Python 101 - Il linguaggio",
+      "docente": "M",
+      "argomento": "il linguaggio Python",
+      "slide": "DS Python Crash Course - 02 language"
+    },
+    "DS 2024_2025 2024-09-17 (I)": {
+      "nome": "DS Lezione 2024-09-17 (I) - Magnini - Python 101 - Progetti Python",
+      "docente": "M",
+      "argomento": "gestire un progetto Python: moduli, pacchetti, dipendenze, Poetry",
+      "slide": "DS Python Crash Course - 03 python-project"
+    },
+    "DS 2024_2025 2024-09-17 (II)": {
+      "nome": "DS Lezione 2024-09-17 (II) - Magnini - Python 101 - Esempio con Poetry",
+      "docente": "M",
+      "argomento": "esempio pratico di progetto con Poetry (repository calculator)",
+      "slide": "DS Python Crash Course - 05 example"
+    },
+    "DS 2024_2025 2024-09-17 (III)": {
+      "nome": "DS Lezione 2024-09-17 (III) - Magnini - Python 101 - QA e TDD",
+      "docente": "M",
+      "argomento": "quality assurance, riproducibilità e test-driven development",
+      "slide": "DS Python Crash Course - 04 qa-tdd"
+    },
+    "DS 2024_2025 2024-09-23 (I)": {
+      "nome": "DS Lezione 2024-09-23 (I) - Omicini - Presentazione del corso",
+      "docente": "O",
+      "argomento": "presentazione del corso: organizzazione, materiali, esame e progetto",
+      "slide": "A0_About_the_Course"
+    },
+    "DS 2024_2025 2024-09-23 (II)": {
+      "nome": "DS Lezione 2024-09-23 (II) - Omicini - Why DS e teorema CAP",
+      "docente": "O",
+      "argomento": "perché i sistemi distribuiti; caso di studio: il teorema CAP",
+      "slide": "M0_Why_Distributed_Systems, C1_The_CAP_Theorem"
+    },
+    "DS 2024_2025 2024-09-25 (I)": {
+      "nome": "DS Lezione 2024-09-25 (I) - Omicini - Associazione studentesca",
+      "docente": "O",
+      "argomento": "presentazione di un'associazione studentesca (non è materia d'esame)",
+      "slide": "nessuna"
+    },
+    "DS 2024_2025 2024-09-25 (II)": {
+      "nome": "DS Lezione 2024-09-25 (II) - Omicini - Replicazione e consistenza",
+      "docente": "O",
+      "argomento": "replicazione e consistenza",
+      "slide": "M1_Replication_Consistency"
+    },
+    "DS 2024_2025 2024-09-30 (I)": {
+      "nome": "DS Lezione 2024-09-30 (I) - Omicini - Replicazione e dependability",
+      "docente": "O",
+      "argomento": "fine di replicazione e consistenza; dependability",
+      "slide": "M1_Replication_Consistency, M2_Dependability"
+    },
+    "DS 2024_2025 2024-09-30 (II)": {
+      "nome": "DS Lezione 2024-09-30 (II) - Omicini - Radici dei sistemi distribuiti",
+      "docente": "O",
+      "argomento": "le radici dei sistemi distribuiti: informatica, computazione, sistemi paralleli, concorrenti e distribuiti",
+      "slide": "M3_Roots_of_Distributed_Systems"
+    },
+    "DS 2024_2025 2024-10-02": {
+      "nome": "DS Lezione 2024-10-02 - Omicini - Consenso",
+      "docente": "O",
+      "argomento": "caso di studio: il consenso (accordo, FLP, Paxos)",
+      "slide": "C2_Consensus"
+    },
+    "DS 2024_2025 2024-10-07": {
+      "nome": "DS Lezione 2024-10-07 - Omicini - Definizioni e obiettivi",
+      "docente": "O",
+      "argomento": "definizioni e obiettivi dei sistemi distribuiti; middleware",
+      "slide": "M4_Definitions_Goals"
+    },
+    "DS 2024_2025 2024-10-09": {
+      "nome": "DS Lezione 2024-10-09 - Omicini - Tipi di sistemi distribuiti",
+      "docente": "O",
+      "argomento": "tipi di sistemi distribuiti: computing, information e pervasive systems",
+      "slide": "M5_Sorts_of_Distributed_Systems"
+    },
+    "DS 2024_2025 2024-10-14": {
+      "nome": "DS Lezione 2024-10-14 - Omicini - Blockchain (1)",
+      "docente": "O",
+      "argomento": "caso di studio: blockchain, prima parte; consigli sulla scelta del progetto",
+      "slide": "C3_Blockchain"
+    },
+    "DS 2024_2025 2024-10-16": {
+      "nome": "DS Lezione 2024-10-16 - Omicini - Blockchain (2)",
+      "docente": "O",
+      "argomento": "caso di studio: blockchain, seconda parte (DLT, smart contract)",
+      "slide": "C3_Blockchain"
+    },
+    "DS 2024_2025 2024-10-21 (I)": {
+      "nome": "DS Lezione 2024-10-21 (I) - Omicini - Architetture software e di sistema",
+      "docente": "O",
+      "argomento": "architetture software e di sistema, stili architetturali",
+      "slide": "M6_Software_System_Architectures"
+    },
+    "DS 2024_2025 2024-10-21 (II)": {
+      "nome": "DS Lezione 2024-10-21 (II) - Omicini - ReST",
+      "docente": "O",
+      "argomento": "caso di studio: ReST",
+      "slide": "C4_ReST"
+    },
+    "DS 2024_2025 2024-10-23": {
+      "nome": "DS Lezione 2024-10-23 - Ciatto - Module 2 - Presentazione e preliminari",
+      "docente": "C",
+      "argomento": "presentazione del Module 2 (organizzazione, regole del progetto) e preliminari",
+      "slide": "DS Module 2 - 00 About the course, DS Module 2 - 01 Preliminaries"
+    },
+    "DS 2024_2025 2024-10-28 (I)": {
+      "nome": "DS Lezione 2024-10-28 (I) - Omicini - Algebra dei processi",
+      "docente": "O",
+      "argomento": "algebra dei processi",
+      "slide": "M7_Process_Algebra"
+    },
+    "DS 2024_2025 2024-10-28 (II)": {
+      "nome": "DS Lezione 2024-10-28 (II) - Omicini - Clock logici",
+      "docente": "O",
+      "argomento": "caso di studio: clock logici (Lamport)",
+      "slide": "C5_Logical_Clocks"
+    },
+    "DS 2024_2025 2024-10-30": {
+      "nome": "DS Lezione 2024-10-30 - Ciatto - Preliminari e socket UDP",
+      "docente": "C",
+      "argomento": "fine dei preliminari; comunicazione con socket UDP",
+      "slide": "DS Module 2 - 01 Preliminaries, DS Module 2 - 02 Communication"
+    },
+    "DS 2024_2025 2024-11-04 (I)": {
+      "nome": "DS Lezione 2024-11-04 (I) - Omicini - Computing with time",
+      "docente": "O",
+      "argomento": "il tempo nei sistemi distribuiti",
+      "slide": "M8_Computing_with_Time"
+    },
+    "DS 2024_2025 2024-11-06": {
+      "nome": "DS Lezione 2024-11-06 - Ciatto - Chat UDP e socket TCP",
+      "docente": "C",
+      "argomento": "comunicazione: chat di gruppo UDP, socket TCP",
+      "slide": "DS Module 2 - 02 Communication"
+    },
+    "DS 2024_2025 2024-11-11 (III)": {
+      "nome": "DS Lezione 2024-11-11 (III) - Omicini - Agenti - hype cycle",
+      "docente": "O",
+      "argomento": "spezzone di 15 minuti: le tecnologie emergenti nell'hype cycle di Gartner, introduzione agli agenti",
+      "slide": "M9_Agents"
+    },
+    "DS 2024_2025 2024-11-13": {
+      "nome": "DS Lezione 2024-11-13 - Ciatto - Serializzazione, RPC, autenticazione",
+      "docente": "C",
+      "argomento": "presentation: serializzazione (JSON), RPC, autenticazione",
+      "slide": "DS Module 2 - 03 Presentation"
+    },
+    "DS 2024_2025 2024-11-18 (II)": {
+      "nome": "DS Lezione 2024-11-18 (II) - Omicini - JADE",
+      "docente": "O",
+      "argomento": "caso di studio: JADE",
+      "slide": "C6_Jade"
+    },
+    "DS 2024_2025 2024-11-20": {
+      "nome": "DS Lezione 2024-11-20 - Ciatto - Deserializzazione e RPC",
+      "docente": "C",
+      "argomento": "presentation: deserializzazione e RPC (seguito)",
+      "slide": "DS Module 2 - 03 Presentation"
+    },
+    "DS 2024_2025 2024-11-25 (I)": {
+      "nome": "DS Lezione 2024-11-25 (I) - Omicini - Coordinazione e Linda",
+      "docente": "O",
+      "argomento": "coordinazione: il modello Linda",
+      "slide": "M10_Coordination, C7_Linda"
+    },
+    "DS 2024_2025 2024-11-27": {
+      "nome": "DS Lezione 2024-11-27 - Omicini - Il progetto d'esame",
+      "docente": "O",
+      "argomento": "il progetto d'esame: come sceglierlo, svilupparlo e documentarlo (presente anche il tutor Matteo Magnini)",
+      "slide": "DS XWiki 2024-25 - Project Rules, DS XWiki 2024-25 - Project Guidelines"
+    },
+    "DS 2024_2025 2024-12-04": {
+      "nome": "DS Lezione 2024-12-04 - Ciatto - Pong distribuito (1)",
+      "docente": "C",
+      "argomento": "caso di studio: Pong distribuito, prima parte",
+      "slide": "DS Module 2 - 04 Distributed Pong"
+    },
+    "DS 2024_2025 2024-12-09": {
+      "nome": "DS Lezione 2024-12-09 - Omicini - Code mobility e computing with space",
+      "docente": "O",
+      "argomento": "mobilità del codice e computing with space (ultima lezione del Module 1)",
+      "slide": "C8_Code_Mobility, M11_Computing_with_Space"
+    },
+    "DS 2024_2025 2024-12-11": {
+      "nome": "DS Lezione 2024-12-11 - Ciatto - Pong distribuito (2)",
+      "docente": "C",
+      "argomento": "caso di studio: Pong distribuito, seconda parte",
+      "slide": "DS Module 2 - 04 Distributed Pong"
+    }
+  }
+}

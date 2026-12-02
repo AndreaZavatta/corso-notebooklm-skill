@@ -1,0 +1,15 @@
+{
+  "name": "corso-notebooklm",
+  "owner": {
+    "name": "Giosuè Giocondo Mainardi",
+    "url": "https://github.com/g-mainardi"
+  },
+  "plugins": [
+    {
+      "name": "corso-notebooklm",
+      "source": "./",
+      "description": "Porta un corso universitario su NotebookLM: materiale da Virtuale, registrazioni delle lezioni trascritte con Whisper, correzioni e caricamento.",
+      "license": "MIT"
+    }
+  ]
+}
