@@ -21,8 +21,9 @@ import urllib.request
 from pathlib import Path
 
 ITEM = re.compile(r'data-sectionname="([^"]*)"|modtype_(\w+)[^>]*?data-id="(\d+)".*?data-activityname="([^"]*)"', re.S)
-# only the folder's own files: theme assets (favicon, CSS) are pluginfile links too
-FOLDERFILE = re.compile(r'href="([^"]*/pluginfile\.php/\d+/mod_folder/content/\d+/([^"?]+)[^"]*)"')
+# only the folder's own files on Virtuale: theme assets (favicon, CSS) are pluginfile links too, and a link elsewhere
+# with that path in its query would make the script fetch it (a service on this machine, say) as course material
+FOLDERFILE = re.compile(r'href="(https://virtuale\.unibo\.it/pluginfile\.php/\d+/mod_folder/content/\d+/([^"?]+)[^"]*)"')
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -120,9 +121,11 @@ def demo() -> None:
             '<li class="activity url modtype_url" data-id="8"><div data-activityname="Repo &amp;amp; wiki">')
     assert list(activities(page)) == [("Slides & notes", "resource", "7", "M0 Intro"), ("Slides & notes", "url", "8", "Repo & wiki")]
     assert safe("Slides / Module 1") == "Slides - Module 1"
-    folder = ('<a href="https://x/pluginfile.php/9/mod_folder/content/0/sub/es%201.txt?forcedownload=1">'
-              '<link href="/pluginfile.php/1/theme_boost_union/additionalresources/0/fa.css">')
-    assert FOLDERFILE.findall(folder) == [("https://x/pluginfile.php/9/mod_folder/content/0/sub/es%201.txt?forcedownload=1", "sub/es%201.txt")]
+    folder = ('<a href="https://virtuale.unibo.it/pluginfile.php/9/mod_folder/content/0/sub/es%201.txt?forcedownload=1">'
+              '<link href="/pluginfile.php/1/theme_boost_union/additionalresources/0/fa.css">'
+              '<a href="http://127.0.0.1:8080/x?a=/pluginfile.php/9/mod_folder/content/0/y">')
+    assert FOLDERFILE.findall(folder) == [
+        ("https://virtuale.unibo.it/pluginfile.php/9/mod_folder/content/0/sub/es%201.txt?forcedownload=1", "sub/es%201.txt")]
 
 
 if __name__ == "__main__":
