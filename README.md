@@ -70,3 +70,7 @@ skills/corso-notebooklm/
 ```
 
 Gli script Python con logica propria contengono un controllo `demo()` che parte a ogni esecuzione.
+
+## Contribuire
+
+Le pull request si uniscono a `main` sempre con rebase (`gh pr merge --rebase`), mai con un commit di merge o uno squash.
