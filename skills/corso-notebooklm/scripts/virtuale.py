@@ -49,7 +49,8 @@ def activities(page: str):
         if m.group(1) is not None:
             section = html.unescape(m.group(1))
         else:
-            yield section, m.group(2), m.group(3), html.unescape(m.group(4))
+            # Moodle escapes the activity name twice in data-activityname: "&amp;amp;" for "&"
+            yield section, m.group(2), m.group(3), html.unescape(html.unescape(m.group(4)))
 
 
 def safe(name: str) -> str:
@@ -116,8 +117,8 @@ def demo() -> None:
     page = ('<li data-sectionname="Slides &amp; notes">'
             '<li class="activity resource modtype_resource " id="module-7" data-id="7">'
             '<div class="activity-item" data-activityname="M0 Intro">'
-            '<li class="activity url modtype_url" data-id="8"><div data-activityname="Repo">')
-    assert list(activities(page)) == [("Slides & notes", "resource", "7", "M0 Intro"), ("Slides & notes", "url", "8", "Repo")]
+            '<li class="activity url modtype_url" data-id="8"><div data-activityname="Repo &amp;amp; wiki">')
+    assert list(activities(page)) == [("Slides & notes", "resource", "7", "M0 Intro"), ("Slides & notes", "url", "8", "Repo & wiki")]
     assert safe("Slides / Module 1") == "Slides - Module 1"
     folder = ('<a href="https://x/pluginfile.php/9/mod_folder/content/0/sub/es%201.txt?forcedownload=1">'
               '<link href="/pluginfile.php/1/theme_boost_union/additionalresources/0/fa.css">')
